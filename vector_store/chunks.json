@@ -1,0 +1,209 @@
+[
+    {
+        "chunk_id": "6dbecaaf-7bd6-4c65-b721-b428bc74aa26",
+        "document_id": "doc_001",
+        "title": "Refund Policy",
+        "category": "policy",
+        "source": "refund_policy.txt",
+        "chunk_number": 1,
+        "content": "Our refund policy: 30 days, full refund with receipt."
+    },
+    {
+        "chunk_id": "1d89e422-3387-4a8f-89cd-c7f0454fbd5c",
+        "document_id": "doc_002",
+        "title": "Shipping Policy",
+        "category": "shipping",
+        "source": "shipping_policy.txt",
+        "chunk_number": 1,
+        "content": "Shipping takes 3-5 business days for domestic orders."
+    },
+    {
+        "chunk_id": "ee2ad321-ec83-4683-98c8-6945b864db40",
+        "document_id": "doc_003",
+        "title": "Payment Methods",
+        "category": "payment",
+        "source": "payment_policy.txt",
+        "chunk_number": 1,
+        "content": "We accept Visa, Mastercard, and PayPal."
+    },
+    {
+        "chunk_id": "4f74d589-7c3f-4697-b757-48c2ab9534eb",
+        "document_id": "doc_005",
+        "title": "Detailed Return and Refund Policy",
+        "category": "policy",
+        "source": "detailed_return_policy.txt",
+        "chunk_number": 1,
+        "content": "Our company offers a customer-friendly return and refund policy designed to make shopping simple and"
+    },
+    {
+        "chunk_id": "5cebaa03-2265-41d6-8a9f-adb7fa7f1b46",
+        "document_id": "doc_005",
+        "title": "Detailed Return and Refund Policy",
+        "category": "policy",
+        "source": "detailed_return_policy.txt",
+        "chunk_number": 2,
+        "content": "shopping simple and transparent. Customers may request a return within 30 days of receiving their o"
+    },
+    {
+        "chunk_id": "f2e2b5ad-a7a1-4ddd-90ce-9efdf8a309bf",
+        "document_id": "doc_005",
+        "title": "Detailed Return and Refund Policy",
+        "category": "policy",
+        "source": "detailed_return_policy.txt",
+        "chunk_number": 3,
+        "content": "of receiving their order, provided that the product is unused, in its original packaging, and accomp"
+    },
+    {
+        "chunk_id": "825209c9-b470-4350-b501-895af59bb9e2",
+        "document_id": "doc_005",
+        "title": "Detailed Return and Refund Policy",
+        "category": "policy",
+        "source": "detailed_return_policy.txt",
+        "chunk_number": 4,
+        "content": "ackaging, and accompanied by proof of purchase. Once a return request is approved, the customer will"
+    },
+    {
+        "chunk_id": "50ba425f-4c5f-49dc-a598-53713fff3c38",
+        "document_id": "doc_005",
+        "title": "Detailed Return and Refund Policy",
+        "category": "policy",
+        "source": "detailed_return_policy.txt",
+        "chunk_number": 5,
+        "content": "d, the customer will receive instructions for sending the item back to our warehouse. Products that"
+    },
+    {
+        "chunk_id": "0a61d845-e0be-47dd-a579-67d6f78b64e3",
+        "document_id": "doc_005",
+        "title": "Detailed Return and Refund Policy",
+        "category": "policy",
+        "source": "detailed_return_policy.txt",
+        "chunk_number": 6,
+        "content": "ouse. Products that arrive damaged or defective should be reported to customer support within 48 hou"
+    },
+    {
+        "chunk_id": "a83aad7d-b758-46ec-b602-b59999b8f56b",
+        "document_id": "doc_005",
+        "title": "Detailed Return and Refund Policy",
+        "category": "policy",
+        "source": "detailed_return_policy.txt",
+        "chunk_number": 7,
+        "content": "upport within 48 hours of delivery, along with photographs showing the issue. Our support team will"
+    },
+    {
+        "chunk_id": "571c47a4-b7c4-443c-9117-330162d4bb36",
+        "document_id": "doc_005",
+        "title": "Detailed Return and Refund Policy",
+        "category": "policy",
+        "source": "detailed_return_policy.txt",
+        "chunk_number": 8,
+        "content": "r support team will review the information and may arrange a replacement or a full refund depending"
+    },
+    {
+        "chunk_id": "b3ae27ff-fdfa-45c8-9549-16e9c35ef096",
+        "document_id": "doc_005",
+        "title": "Detailed Return and Refund Policy",
+        "category": "policy",
+        "source": "detailed_return_policy.txt",
+        "chunk_number": 9,
+        "content": "ll refund depending on the customer's preference and product availability. Refunds are generally pro"
+    },
+    {
+        "chunk_id": "470a20a4-200a-453c-8ffc-c6b32f88b52b",
+        "document_id": "doc_005",
+        "title": "Detailed Return and Refund Policy",
+        "category": "policy",
+        "source": "detailed_return_policy.txt",
+        "chunk_number": 10,
+        "content": "ds are generally processed within five to seven business days after the returned product has been in"
+    },
+    {
+        "chunk_id": "65c507ac-75eb-43cd-a1e7-bf5ac2055dab",
+        "document_id": "doc_005",
+        "title": "Detailed Return and Refund Policy",
+        "category": "policy",
+        "source": "detailed_return_policy.txt",
+        "chunk_number": 11,
+        "content": "product has been inspected and approved. The amount will be credited to the original payment method"
+    },
+    {
+        "chunk_id": "d817cb0a-72b8-47cf-a5c0-fd9658682532",
+        "document_id": "doc_005",
+        "title": "Detailed Return and Refund Policy",
+        "category": "policy",
+        "source": "detailed_return_policy.txt",
+        "chunk_number": 12,
+        "content": "ginal payment method, although the time required for the credit to appear may depend on the bank or"
+    },
+    {
+        "chunk_id": "02940b12-8d68-47fe-9118-d8831c22882c",
+        "document_id": "doc_005",
+        "title": "Detailed Return and Refund Policy",
+        "category": "policy",
+        "source": "detailed_return_policy.txt",
+        "chunk_number": 13,
+        "content": "pend on the bank or payment provider. Certain products, including personalised items, digital downlo"
+    },
+    {
+        "chunk_id": "9f81834f-7326-4873-9bda-ed2ddd2c6d4c",
+        "document_id": "doc_005",
+        "title": "Detailed Return and Refund Policy",
+        "category": "policy",
+        "source": "detailed_return_policy.txt",
+        "chunk_number": 14,
+        "content": "tems, digital downloads, and products marked as final sale, cannot be returned unless they arrive da"
+    },
+    {
+        "chunk_id": "80667001-b8a7-4be9-b7c4-0052c9ed424b",
+        "document_id": "doc_005",
+        "title": "Detailed Return and Refund Policy",
+        "category": "policy",
+        "source": "detailed_return_policy.txt",
+        "chunk_number": 15,
+        "content": "nless they arrive damaged or are covered by a separate warranty. Customers should contact support be"
+    },
+    {
+        "chunk_id": "84cc7629-a1db-4b2d-8045-f213e3b1d608",
+        "document_id": "doc_005",
+        "title": "Detailed Return and Refund Policy",
+        "category": "policy",
+        "source": "detailed_return_policy.txt",
+        "chunk_number": 16,
+        "content": "d contact support before shipping an item back because returns sent without approval may be delayed."
+    },
+    {
+        "chunk_id": "f8006af5-7d3c-4d3c-8340-b320896b4f28",
+        "document_id": "doc_005",
+        "title": "Detailed Return and Refund Policy",
+        "category": "policy",
+        "source": "detailed_return_policy.txt",
+        "chunk_number": 17,
+        "content": "oval may be delayed. Shipping charges paid on the original order are not refundable unless the retur"
+    },
+    {
+        "chunk_id": "194e72ed-59f9-42cd-99ec-0f97c1dd9a15",
+        "document_id": "doc_005",
+        "title": "Detailed Return and Refund Policy",
+        "category": "policy",
+        "source": "detailed_return_policy.txt",
+        "chunk_number": 18,
+        "content": "ble unless the return is caused by an error on our side. For additional help, customers can contact"
+    },
+    {
+        "chunk_id": "80106445-5807-4c46-b3fc-6b33dfa5d845",
+        "document_id": "doc_005",
+        "title": "Detailed Return and Refund Policy",
+        "category": "policy",
+        "source": "detailed_return_policy.txt",
+        "chunk_number": 19,
+        "content": "stomers can contact support@example.com and include their order number in the message."
+    },
+    {
+        "chunk_id": "f68683ed-dccb-4d6f-bcff-108d6e0d8dc1",
+        "document_id": "doc_005",
+        "title": "Detailed Return and Refund Policy",
+        "category": "policy",
+        "source": "detailed_return_policy.txt",
+        "chunk_number": 20,
+        "content": "ssage."
+    }
+]

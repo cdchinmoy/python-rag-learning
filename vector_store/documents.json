@@ -1,0 +1,23 @@
+[
+    {
+        "id": "doc_001",
+        "title": "Refund Policy",
+        "category": "policy",
+        "source": "refund_policy.txt",
+        "content": "Our refund policy: 30 days, full refund with receipt."
+    },
+    {
+        "id": "doc_002",
+        "title": "Shipping Policy",
+        "category": "shipping",
+        "source": "shipping_policy.txt",
+        "content": "Shipping takes 3-5 business days for domestic orders."
+    },
+    {
+        "id": "doc_003",
+        "title": "Payment Methods",
+        "category": "payment",
+        "source": "payment_policy.txt",
+        "content": "We accept Visa, Mastercard, and PayPal."
+    }
+]

@@ -1,0 +1,31 @@
+[
+    {
+        "id": "doc_001",
+        "title": "Refund Policy",
+        "category": "policy",
+        "source": "refund_policy.txt",
+        "content": "Our refund policy: 30 days, full refund with receipt."
+    },
+    {
+        "id": "doc_002",
+        "title": "Shipping Policy",
+        "category": "shipping",
+        "source": "shipping_policy.txt",
+        "content": "Shipping takes 3-5 business days for domestic orders."
+    },
+    {
+        "id": "doc_003",
+        "title": "Payment Methods",
+        "category": "payment",
+        "source": "payment_policy.txt",
+        "content": "We accept Visa, Mastercard, and PayPal."
+    },
+    {
+        "id": "doc_005",
+        "title": "Detailed Return and Refund Policy",
+        "category": "policy",
+        "source": "detailed_return_policy.txt",
+        "content": "Our company offers a customer-friendly return and refund policy designed to make shopping simple and transparent. Customers may request a return within 30 days of receiving their order, provided that the product is unused, in its original packaging, and accompanied by proof of purchase. Once a return request is approved, the customer will receive instructions for sending the item back to our warehouse. Products that arrive damaged or defective should be reported to customer support within 48 hours of delivery, along with photographs showing the issue. Our support team will review the information and may arrange a replacement or a full refund depending on the customer's preference and product availability. Refunds are generally processed within five to seven business days after the returned product has been inspected and approved. The amount will be credited to the original payment method, although the time required for the credit to appear may depend on the bank or payment provider. Certain products, including personalised items, digital downloads, and products marked as final sale, cannot be returned unless they arrive damaged or are covered by a separate warranty. Customers should contact support before shipping an item back because returns sent without approval may be delayed. Shipping charges paid on the original order are not refundable unless the return is caused by an error on our side. For additional help, customers can contact support@example.com and include their order number in the message."
+
+    }
+]
